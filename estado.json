@@ -1,0 +1,98 @@
+{
+  "avisosVistos": [
+    "urn:oid:2.49.0.0.76.0.2026.28816.1",
+    "urn:oid:2.49.0.0.76.0.2026.28821.1",
+    "urn:oid:2.49.0.0.76.0.2026.28822.1",
+    "urn:oid:2.49.0.0.76.0.2026.28825.1",
+    "urn:oid:2.49.0.0.76.0.2026.28827.1"
+  ],
+  "enviados": {
+    "falha-dc": {
+      "t": 1796239912990,
+      "nivel": 0
+    },
+    "calor-2026-12-04": {
+      "t": 1796366445323,
+      "nivel": 0
+    },
+    "tempestade-6h": {
+      "t": 1796404830087,
+      "nivel": 1
+    }
+  },
+  "ultimoResumo": "2026-12-05",
+  "falhasInmet": 0,
+  "avisosAtivos": [
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-05 00:01",
+      "fim": "2026-12-05 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo",
+      "inicio": "2026-12-05 08:05",
+      "fim": "2026-12-05 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo",
+      "inicio": "2026-12-06 00:01",
+      "fim": "2026-12-06 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-06 00:01",
+      "fim": "2026-12-06 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-07 00:01",
+      "fim": "2026-12-07 23:59"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-05T15:00:39.296Z",
+  "modelos": {
+    "modelos": [
+      {
+        "nome": "ECMWF (Europa)",
+        "tempestade": false,
+        "rajada": 24.1,
+        "chuva": 10.869999999999997
+      },
+      {
+        "nome": "GFS (NOAA/EUA)",
+        "tempestade": false,
+        "rajada": 15.5,
+        "chuva": 9
+      },
+      {
+        "nome": "ICON (Alemanha)",
+        "tempestade": true,
+        "rajada": 29.2,
+        "chuva": 15.099999999999998
+      },
+      {
+        "nome": "UK Met Office",
+        "tempestade": false,
+        "rajada": 22.7,
+        "chuva": 11.6
+      }
+    ],
+    "agora": {
+      "chuva2h": 5.690000000000001,
+      "raj2h": 24.5,
+      "temp2h": true
+    }
+  },
+  "dcVistos": [],
+  "falhasDC": 0,
+  "radar": {
+    "zona": 4,
+    "forca": 2,
+    "pendente": null
+  }
+}
