@@ -1,0 +1,84 @@
+{
+  "avisosVistos": [
+    "urn:oid:2.49.0.0.76.0.2026.28866.1",
+    "urn:oid:2.49.0.0.76.0.2026.28874.1",
+    "urn:oid:2.49.0.0.76.0.2026.28879.1"
+  ],
+  "enviados": {
+    "falha-dc": {
+      "t": 1797020513835,
+      "nivel": 0
+    },
+    "calor-2026-12-13": {
+      "t": 1797044515322,
+      "nivel": 0
+    },
+    "tempestade-6h": {
+      "t": 1797081042271,
+      "nivel": 1
+    }
+  },
+  "ultimoResumo": "2026-12-12",
+  "falhasInmet": 0,
+  "avisosAtivos": [
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-12 00:01",
+      "fim": "2026-12-12 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-15 00:00",
+      "fim": "2026-12-15 23:59"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-13 00:00",
+      "fim": "2026-12-13 23:59"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-12T14:00:56.074Z",
+  "modelos": {
+    "modelos": [
+      {
+        "nome": "ECMWF (Europa)",
+        "tempestade": true,
+        "rajada": 27.7,
+        "chuva": 6.16
+      },
+      {
+        "nome": "GFS (NOAA/EUA)",
+        "tempestade": false,
+        "rajada": 16.2,
+        "chuva": 0
+      },
+      {
+        "nome": "ICON (Alemanha)",
+        "tempestade": false,
+        "rajada": 26.3,
+        "chuva": 0
+      },
+      {
+        "nome": "UK Met Office",
+        "tempestade": true,
+        "rajada": 33.5,
+        "chuva": 0
+      }
+    ],
+    "agora": {
+      "chuva2h": 3.9,
+      "raj2h": 34.9,
+      "temp2h": true
+    }
+  },
+  "dcVistos": [],
+  "falhasDC": 0,
+  "radar": {
+    "zona": 0,
+    "forca": 0,
+    "pendente": null
+  }
+}
