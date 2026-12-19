@@ -1,0 +1,66 @@
+{
+  "avisosVistos": [
+    "urn:oid:2.49.0.0.76.0.2026.28925.1"
+  ],
+  "enviados": {
+    "tempestade-6h": {
+      "t": 1797635477546,
+      "nivel": 1
+    },
+    "calor-2026-12-20": {
+      "t": 1797649271568,
+      "nivel": 0
+    }
+  },
+  "ultimoResumo": "2026-12-19",
+  "falhasInmet": 0,
+  "avisosAtivos": [
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-20 00:00",
+      "fim": "2026-12-20 23:59"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-19T11:30:44.828Z",
+  "modelos": {
+    "modelos": [
+      {
+        "nome": "ECMWF (Europa)",
+        "tempestade": false,
+        "rajada": 36,
+        "chuva": 1.03
+      },
+      {
+        "nome": "GFS (NOAA/EUA)",
+        "tempestade": false,
+        "rajada": 23.4,
+        "chuva": 0
+      },
+      {
+        "nome": "ICON (Alemanha)",
+        "tempestade": false,
+        "rajada": 23,
+        "chuva": 0
+      },
+      {
+        "nome": "UK Met Office",
+        "tempestade": false,
+        "rajada": 36.4,
+        "chuva": 0
+      }
+    ],
+    "agora": {
+      "chuva2h": 0,
+      "raj2h": 26.3,
+      "temp2h": false
+    }
+  },
+  "dcVistos": [],
+  "falhasDC": 0,
+  "radar": {
+    "zona": 0,
+    "forca": 0,
+    "pendente": null
+  }
+}
