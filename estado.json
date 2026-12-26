@@ -1,0 +1,103 @@
+{
+  "avisosVistos": [
+    "urn:oid:2.49.0.0.76.0.2026.28966.1",
+    "urn:oid:2.49.0.0.76.0.2026.28966.1",
+    "urn:oid:2.49.0.0.76.0.2026.28989.1",
+    "urn:oid:2.49.0.0.76.0.2026.28993.1"
+  ],
+  "enviados": {
+    "falha-inmet": {
+      "t": 1798177298675,
+      "nivel": 0
+    },
+    "calor-2026-12-25": {
+      "t": 1798081281172,
+      "nivel": 0
+    },
+    "calor-2026-12-26": {
+      "t": 1798167676538,
+      "nivel": 0
+    },
+    "seco-2026-12-26": {
+      "t": 1798167676538,
+      "nivel": 0
+    },
+    "calor-2026-12-27": {
+      "t": 1798254052134,
+      "nivel": 0
+    },
+    "seco-2026-12-27": {
+      "t": 1798254052134,
+      "nivel": 0
+    }
+  },
+  "ultimoResumo": "2026-12-26",
+  "falhasInmet": 1,
+  "avisosAtivos": [
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-26 08:15",
+      "fim": "2026-12-26 23:59"
+    },
+    {
+      "descricao": "Onda de Calor",
+      "severidade": "Grande Perigo",
+      "inicio": "2026-12-23 12:25",
+      "fim": "2026-12-28 18:00"
+    },
+    {
+      "descricao": "Onda de Calor",
+      "severidade": "Grande Perigo",
+      "inicio": "2026-12-23 12:25",
+      "fim": "2026-12-28 18:00"
+    },
+    {
+      "descricao": "Tempestade",
+      "severidade": "Perigo Potencial",
+      "inicio": "2026-12-27 00:00",
+      "fim": "2026-12-27 23:59"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-26T15:02:46.830Z",
+  "modelos": {
+    "modelos": [
+      {
+        "nome": "ECMWF (Europa)",
+        "tempestade": false,
+        "rajada": 28.4,
+        "chuva": 0.09
+      },
+      {
+        "nome": "GFS (NOAA/EUA)",
+        "tempestade": false,
+        "rajada": 14,
+        "chuva": 0
+      },
+      {
+        "nome": "ICON (Alemanha)",
+        "tempestade": false,
+        "rajada": 27.4,
+        "chuva": 0
+      },
+      {
+        "nome": "UK Met Office",
+        "tempestade": false,
+        "rajada": 36,
+        "chuva": 0.1
+      }
+    ],
+    "agora": {
+      "chuva2h": 0,
+      "raj2h": 34.6,
+      "temp2h": false
+    }
+  },
+  "dcVistos": [],
+  "falhasDC": 0,
+  "radar": {
+    "zona": 0,
+    "forca": 0,
+    "pendente": null
+  }
+}
